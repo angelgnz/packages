@@ -4,40 +4,40 @@ Hash: SHA512
 Architectures: amd64
 Codename: stable
 Components: main
-Date: Fri, 11 Dec 2026 18:52:48 +0000
+Date: Sat, 12 Dec 2026 02:46:25 +0000
 Description: Central signed APT repository for angelgnz Linux packages
 Label: angelgnz // pkg
 Origin: angelgnz
 Suite: stable
 MD5Sum:
- 1f8900c4407dfaf15c5a153c073f8563              218 Release
- d404aa15697e4808d11794d266d6bc38             1447 main/binary-amd64/Packages
- 6ba300e806c37fde719aadb4170cdad3              831 main/binary-amd64/Packages.gz
+ fd5f16fe8bb76af00204abf8e08a7c9f              218 Release
+ 3643bf3eb5523e41870e3efe9d4070e5             1430 main/binary-amd64/Packages
+ 9e2f28b7af0142e6daabb9c88b5d1dd1              829 main/binary-amd64/Packages.gz
 SHA1:
- 80074d825724e682dec9386682061dc1c568d1e8              218 Release
- 59a43ca31b64d42e8f8f8fa29a9ac7f07bd5c792             1447 main/binary-amd64/Packages
- fde206cf7982720e99cd875451dc0cbcab5e1202              831 main/binary-amd64/Packages.gz
+ fdcbe19589d8b4dd24621614aa07cb025baf72b4              218 Release
+ f81c7021718e0c307a1b185e7a77cfc1827c9938             1430 main/binary-amd64/Packages
+ eee51f1270e8cd076237d0af0bf4fa1f0dc143f1              829 main/binary-amd64/Packages.gz
 SHA256:
- 86dcc6d834134b312d8c2ee11d777df019837be2cfed5595147bd6ca8e9a021f              218 Release
- cfdddf695b6facafd9b01ce39cf3b833352844eca3b9740a91d87188c5e16d78             1447 main/binary-amd64/Packages
- f1e8137d99832f42e28aa8899ee6b19698df03da7da5a96f4c52295dd078c491              831 main/binary-amd64/Packages.gz
+ 21849c1f8cf37acae68c9f47c21d989c6b610895f0f6df31cb76739302089bc3              218 Release
+ b0ff2a2b7cab9b267727c30d79aeb31d0d00089798b00b6b5c34308fa6ca111f             1430 main/binary-amd64/Packages
+ a0dc28c27b32355d36deb8b4b691e6264213322a7a573b82e537e3f9c52732c2              829 main/binary-amd64/Packages.gz
 SHA512:
- 7eb09c1db4ba1fef4eb9a9b3da7543f48e005bacfda3e8164bb3dd32108c2dc071fad7613983c0cb491042118179a399c7e4fa964cbcc2efaec979f63fff87f8              218 Release
- 74238d0cbe79607ccfa801181e7e9e9c5e79f847f84e6a997fed32c3bb9a0d3e8702f8497343f75f3005180b9e618109841edea3e5a97dd68e13cd121a2c3e82             1447 main/binary-amd64/Packages
- c23f44892bf2b3d99b98c767c8f0110e48d8d098186904e9c3981fb5bbd299a05f687093a58e2fe53c4b699bc3aab454261a350507d0dcf867f14c76fa469700              831 main/binary-amd64/Packages.gz
+ 03998af1a0c127ec9bf01702433ec7d099723ef5e4eb6cf3995b3e7a2ee0f70fbc8fe02e665889dacdc2a5092f5db261b1bcc0efe4261f80483e46a84b8ded84              218 Release
+ 89dc2ccfd7bbaec9e8a132515d172730596d5eb932e7ce86e895c394b71b8c6e60cd67ccb1739de4b6009835013ade0c0233d9141d148a550d410b5dd84e907e             1430 main/binary-amd64/Packages
+ cf49b5023545263ba7000a2e59a5c3c2c2b82c69550f404fc685dd5bf46b76ed7be1a4a12ec8d57f6a838297b3517977744d4810eb777752c102f61f871ee61c              829 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEES5s0Co7p18silyQNsG3uAYTUCzgFAmscRoAACgkQsG3uAYTU
-Czg/9A//dj3eZkUpXz8b5a2OaFZB9gg27luIioriFHoy0qhv4+t1Q6J+2VijDfGH
-un0527TelA19CICI0lIvcbX9VAbu7d7D7NTen80wMZA3HLrhfWlAxn3u+msYkAR2
-Xsb3yM7gS713htCqfDf7PRIqks3Xmr8TK6KCbdurua3mqExui5161CBtXZYbwN82
-wXZhXdVkv8EwyqyLBHkwLeVPSV4lFogVmw0W92X/QBeYuKHxozyYie4QovJWOyQv
-O4TZb8BfkAgvDUtAdOH7kujg2BLCGdy+JJOsT0BOah3Y/V3Xd3d4eIuA7bPbns6p
-3I/HZqGiu7qrEkVjCrc72sIHMEB93vJTMIp+E6B6VBXNki05WPTNcPZcGZ27VeZ+
-tkW6BiH0VF1OzIu+HvTAPaPEiDRo1P+FLRgSHHfzwU9BY2a97+9/xAET0EapgNTd
-rHZmC0aq6UUtc/uKFh0/biU3z6ZBBiFigc8rUcJ1ufbWJo5Uo2K4rYLvbhsZ+Ocn
-mXvOoYbfLI/VAUVtTG9BEL5Pr3fqvUyeZdoCvZiRfHp7JChNKQoUkqqzQwYO6pVV
-j0TmMCP2EgxTRbkPg3Gcr8AK7rBkVuP5a4eouYJwYplAi1P8o3VnNiDDuNmGEh/k
-da/1Ky10XMsCGYAxlPE+56MyrfhPCR8D/Z5uKmL88/BZLtZ3Ycs=
-=89BS
+iQIzBAEBCgAdFiEES5s0Co7p18silyQNsG3uAYTUCzgFAmsctYIACgkQsG3uAYTU
+CzhdGQ//dtVRtc8+IjaDM1cw35/fzTSG5JLp+dvGo/UIESjHwgFWGfX3mKzRmrTK
+9rcRs9aSqcgYnBZhHWT2mR58Ryv2Hmru/PAyRouhrDkCzTH9VWjqrteYrZNamxyE
+oWERcJ49hZCI4oJKTI/FTMwRV+1aUxpA7QrZk61k+P7hTP9PkxZXXidPRiDewTHL
+qMng+AeN3f4+vc7Mygv3Q+nlhgcB9sy3a/S0kJ4HE7uPDC8tiJaAuj3ihUv2Dy+1
+d5kXMX3xe7pqAhGsIPrPvrEbrW/fBrbuDwtY0J0hILrkGC+4r+LxRURWhwUnDUWu
+VwSSuvUe24yQStqszW4oVResKsg1VWsGnCNLkWouge9hsOpBmYBLfmHygFMfpxe4
+mqPuMDFJ3DV5Nx2B6XlTCLZjaXExgSsBMs3gfPMaq+/vd2D8Ab6spui/2dDwvTUu
+iU85/EMSTpXdrZBfIlBmWQlQG349Ih/F7MH+vPKJQINh1U0gcprmTqCLjJPGa5nd
+jZxrsUac8abHXvQoSqv5eHqHBzkQjEhUL6YBMni4P0ktW+8ukoKss05g3aP5rHYa
+xpK/y71V0fe/VkOOeNFFNHO2/NuR/47xLBCgYeodYMqTaelx6zA0WWMUnEa3g6v5
+38hAsMY1JcCsK7+3HUfeO03Js3/jI1rjrfccyR+93c6tNm3laSw=
+=7CDz
 -----END PGP SIGNATURE-----
