@@ -15,16 +15,16 @@ Homepage: https://github.com/angelgnz/nxctl
 Description: Open-source Linux alternative to NZXT CAM over liquidctl (CLI, TUI, daemon, and GUI)
 
 Package: x56-hotas-deck
-Version: 0.6.0-1
+Version: 0.6.1-1
 Architecture: amd64
 Maintainer: Angel Gonzalez <https://github.com/angelgnz>
-Installed-Size: 90290
+Installed-Size: 90437
 Depends: libc6 (>= 2.43), libudev1, libudev1 (>= 183), libxkbcommon0
-Filename: pool/main/x/x56-hotas-deck/x56-hotas-deck_0.6.0-1_amd64.deb
-Size: 22750648
-MD5sum: 81d61064539f24aa370c3aae27a7f233
-SHA1: 6a8358deb03e4b7a22521ca614da1f3619f71b38
-SHA256: 5532715ae3f818cca5fca667855b88ff0017c242601c2f9b492a79117c6a306b
+Filename: pool/main/x/x56-hotas-deck/x56-hotas-deck_0.6.1-1_amd64.deb
+Size: 22785120
+MD5sum: d366f31fb4e73753554c2107a319d574
+SHA1: 0d06ac4eddd5408095aa41a49e9755f46888d8aa
+SHA256: 64a53527b0c0596a044d6a8a5b82e3dd09c83116aaf9e77847e2f4c6893631be
 Section: utils
 Priority: optional
 Homepage: https://github.com/angelgnz/x56-hotas-deck
