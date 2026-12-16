@@ -1,24 +1,24 @@
 Architectures: amd64
 Codename: stable
 Components: main
-Date: Mon, 14 Dec 2026 19:57:00 +0000
+Date: Wed, 16 Dec 2026 19:58:10 +0000
 Description: Central signed APT repository for angelgnz Linux packages
 Label: angelgnz // pkg
 Origin: angelgnz
 Suite: stable
 MD5Sum:
- c7782283ee62b6fb6fd079189359633c              218 Release
- 9476bf93b5990992bdc6441907a8fcdd             1430 main/binary-amd64/Packages
- 3a1ccf9c664ac9be55445adc2484b680              829 main/binary-amd64/Packages.gz
+ 3c12d8661f6426febb8004f207a78b26              218 Release
+ 951ea720cdb9ac7df12a2c2acd90e7d4             1430 main/binary-amd64/Packages
+ b632ba42c50120397391a7b210978691              829 main/binary-amd64/Packages.gz
 SHA1:
- 28ecfb9ed4774a153004b3e5400308fdd8d4fdf8              218 Release
- 0fdbc2b80de324e76d4dc775890645b0527451dc             1430 main/binary-amd64/Packages
- 13f21195527c6dcdf469576ef3b3d1cf3f8b4574              829 main/binary-amd64/Packages.gz
+ ec3eae8bdf15edd60a9e1412adaaa54a8bab03d4              218 Release
+ 6b2c33e6392e2a0bf237ab44ce68b62999ebbacb             1430 main/binary-amd64/Packages
+ da2a23610d4ea5c24059a65f6a92714d9145a418              829 main/binary-amd64/Packages.gz
 SHA256:
- 2f51909fbd994e6a41550cf77c63cb0b9db9ec1ee882a57f4a3d7cad6ff50987              218 Release
- 3e1063dd6f664a0bddf4e00967231753b9188f075c205066c49abf4936b66625             1430 main/binary-amd64/Packages
- 2f6f92ecd6c0885131d0463421356639f2cb5787a76ab48f8c725867756160ef              829 main/binary-amd64/Packages.gz
+ 6acf84d8dcbb5bc78c75ee1d1ce29f0fd48be845d6b63660a1d06b8711cb7bf7              218 Release
+ 4399c8fda163d02bb9e6594fb2af1d66804ba59c39a67d18cace9e6fa4f95e7b             1430 main/binary-amd64/Packages
+ 7400c5a7e5e56873ae5f7458d83ee7ed40492586b4ae8c92456607316ac39cd4              829 main/binary-amd64/Packages.gz
 SHA512:
- 32bd488c34d18d48ae9d340fc2718f519873275b41df91dd0f986c8bd092be17d1732012010b7265b09729ba0736910cf0e8c45b8fb28b0b2b5b3ba42f7f56d5              218 Release
- 153bb62420139ad5bebe16a3096840a4792f18094716a2dfef672851bc8ee61ab88dadf861405876ba8ae15be7b2bb285aeda065c01eee0f48d57dd83b9c71e5             1430 main/binary-amd64/Packages
- d230b5ffe212d0d01bc26b85be503d9faa7fe1c05da7c62acf53d2c37ac14cc8ab77f1b421ff286b36045d96b903c0a59a785c6478e2714c44c46fa3bc4efe4c              829 main/binary-amd64/Packages.gz
+ 44de1de90e1f16f85a6dcf553f3e14877af133a61ae2312311763256d62aaf41dffc82ae737343cac5e45b52751f161c352a922349182c6bf0ce97f5f1c03b0f              218 Release
+ eca540aa0f406f51b3e1ff3e85c6bfbdd79598c75c9b27f25c569760c1468f048e60784e23edb469294261b6c18868de021997baf3e949d77b2bfc5af6e5bc91             1430 main/binary-amd64/Packages
+ 72eb26e1b401d7497f3d661d59c556a2eb5b503c336e511229cd43932a54c41430bc9c3a7621ae3392ee30b8892beed0f26a0aa141ec6e56bec50beda2c19665              829 main/binary-amd64/Packages.gz
