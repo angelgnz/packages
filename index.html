@@ -426,7 +426,7 @@
         <div class="badge" data-i18n="heroBadge">GPG-Signed Linux Repository</div>
         <h1>angelgnz // pkg</h1>
         <p class="subtitle" data-i18n="heroSubtitle">
-          Central GPG-signed package repository for nxctl and x56-hotas-deck across Ubuntu/Debian, Fedora, Fedora Atomic/Silverblue, openSUSE, Arch Linux, NixOS, and portable builds.
+          Central GPG-signed package repository for nxctl, x56-hotas-deck, and limusc across Ubuntu/Debian, Fedora, Fedora Atomic/Silverblue, openSUSE, Arch Linux, NixOS, and portable builds.
         </p>
       </div>
       <div class="lang-switch" role="group" aria-label="Language">
@@ -459,6 +459,10 @@
         <button type="button" role="tab" class="pkg-tab" id="tab-x56" aria-selected="false" tabindex="-1">
           <span class="pkg-tab-name">x56-hotas-deck</span>
           <span class="pkg-tab-tag" data-i18n="x56Tag">Saitek / Logitech G X56 Rhino HOTAS</span>
+        </button>
+        <button type="button" role="tab" class="pkg-tab" id="tab-limusc" aria-selected="false" tabindex="-1">
+          <span class="pkg-tab-name">limusc</span>
+          <span class="pkg-tab-tag" data-i18n="limuscTag">Plex &amp; Jellyfin Gapless Music Client</span>
         </button>
       </div>
     </div>
@@ -718,11 +722,140 @@ cd "x56-hotas-deck-${TAG}-x86_64" && sudo ./install.sh</code></pre>
       </div>
     </div>
 
+    <!-- Package Panel 3: limusc -->
+    <div role="tabpanel" id="panel-limusc" aria-labelledby="tab-limusc" hidden="until-found">
+      <div class="panel-inner">
+        <article class="card">
+          <div class="card-header">
+            <h2 class="card-title">Ubuntu / Debian / Mint / Pop!_OS</h2>
+            <span class="pill cyan">APT</span>
+          </div>
+          <p class="card-desc" data-i18n="aptDesc">Add the signed APT repository and install with automatic future updates:</p>
+          <div class="copyable">
+            <pre tabindex="0"><code id="cmd-limusc-apt">curl -fsSL https://angelgnz.github.io/packages/gpg.key | sudo gpg --dearmor -o /usr/share/keyrings/angelgnz-packages.gpg
+echo "deb [arch=amd64 signed-by=/usr/share/keyrings/angelgnz-packages.gpg] https://angelgnz.github.io/packages/apt stable main" | sudo tee /etc/apt/sources.list.d/angelgnz-packages.list
+sudo apt update && sudo apt install limusc</code></pre>
+            <span class="copy">
+              <button type="button" class="copy-button" command="--copy" commandfor="cmd-limusc-apt" aria-label="Copy APT install commands for limusc">
+                <svg class="icon-copy" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                <svg class="icon-check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              </button>
+              <span class="tip" role="status"></span>
+            </span>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-header">
+            <h2 class="card-title">Fedora Workstation</h2>
+            <span class="pill magenta">DNF</span>
+          </div>
+          <p class="card-desc" data-i18n="dnfDesc">Enable the RPM repository with GPG verification:</p>
+          <div class="copyable">
+            <pre tabindex="0"><code id="cmd-limusc-dnf">sudo curl -fsSL https://angelgnz.github.io/packages/rpm/angelgnz-packages.repo -o /etc/yum.repos.d/angelgnz-packages.repo
+sudo dnf install limusc</code></pre>
+            <span class="copy">
+              <button type="button" class="copy-button" command="--copy" commandfor="cmd-limusc-dnf" aria-label="Copy Fedora DNF install commands for limusc">
+                <svg class="icon-copy" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                <svg class="icon-check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              </button>
+              <span class="tip" role="status"></span>
+            </span>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-header">
+            <h2 class="card-title">Fedora Atomic / Silverblue / Kinoite / Bazzite</h2>
+            <span class="pill magenta">rpm-ostree</span>
+          </div>
+          <p class="card-desc" data-i18n="ostreeDesc">Add the repository under /etc/yum.repos.d and layer the signed RPM package cleanly:</p>
+          <div class="copyable">
+            <pre tabindex="0"><code id="cmd-limusc-ostree">sudo curl -fsSL https://angelgnz.github.io/packages/rpm/angelgnz-packages.repo -o /etc/yum.repos.d/angelgnz-packages.repo
+rpm-ostree install limusc
+sudo rpm-ostree apply-live --allow-replacement</code></pre>
+            <span class="copy">
+              <button type="button" class="copy-button" command="--copy" commandfor="cmd-limusc-ostree" aria-label="Copy Fedora Atomic rpm-ostree install commands for limusc">
+                <svg class="icon-copy" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                <svg class="icon-check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              </button>
+              <span class="tip" role="status"></span>
+            </span>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-header">
+            <h2 class="card-title">openSUSE Tumbleweed / Leap &amp; Aeon / MicroOS</h2>
+            <span class="pill green">Zypper</span>
+          </div>
+          <p class="card-desc" data-i18n="zypperDesc">Import the GPG key and add the signed repository:</p>
+          <div class="copyable">
+            <pre tabindex="0"><code id="cmd-limusc-zypper">sudo rpm --import https://angelgnz.github.io/packages/gpg.key
+sudo zypper ar -f https://angelgnz.github.io/packages/rpm angelgnz-packages
+sudo zypper refresh && sudo zypper in limusc
+# On Aeon / MicroOS (immutable):
+# sudo transactional-update pkg install limusc</code></pre>
+            <span class="copy">
+              <button type="button" class="copy-button" command="--copy" commandfor="cmd-limusc-zypper" aria-label="Copy openSUSE Zypper install commands for limusc">
+                <svg class="icon-copy" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                <svg class="icon-check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              </button>
+              <span class="tip" role="status"></span>
+            </span>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-header">
+            <h2 class="card-title">Arch Linux / EndeavourOS / CachyOS</h2>
+            <span class="pill cyan">Pacman</span>
+          </div>
+          <p class="card-desc" data-i18n="archDesc">Trust the signing key, add the [angelgnz] repository block to /etc/pacman.conf, and install:</p>
+          <div class="copyable">
+            <pre tabindex="0"><code id="cmd-limusc-arch">curl -fsSL https://angelgnz.github.io/packages/gpg.key | sudo pacman-key --add -
+sudo pacman-key --lsign-key 4663D045FAB8BFB786EFCDE1246A5814FD9D8BB8
+grep -qxF '[angelgnz]' /etc/pacman.conf || printf '\n[angelgnz]\nSigLevel = Required DatabaseOptional\nServer = https://angelgnz.github.io/packages/arch/$arch\n' | sudo tee -a /etc/pacman.conf
+sudo pacman -Syu limusc</code></pre>
+            <span class="copy">
+              <button type="button" class="copy-button" command="--copy" commandfor="cmd-limusc-arch" aria-label="Copy Arch Linux Pacman install commands for limusc">
+                <svg class="icon-copy" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                <svg class="icon-check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              </button>
+              <span class="tip" role="status"></span>
+            </span>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-header">
+            <h2 class="card-title">Universal Linux (x86_64 Tarball)</h2>
+            <span class="pill green">Tarball</span>
+          </div>
+          <p class="card-desc" data-i18n="limuscTarballDesc">Download and run the portable Linux binary on any x86_64 distribution (requires libmpv and WebKitGTK 4.1):</p>
+          <div class="copyable">
+            <pre tabindex="0"><code id="cmd-limusc-tarball">TAG=$(curl -fsSL https://api.github.com/repos/angelgnz/Limusc/releases/latest | grep -o '"tag_name": "[^"]*"' | cut -d'"' -f4)
+VER="${TAG#v}"
+curl -fsSL "https://github.com/angelgnz/Limusc/releases/download/${TAG}/limusc-${VER}-linux-x86_64.tar.gz" | tar -xz
+"./limusc-${VER}-linux-x86_64/limusc"</code></pre>
+            <span class="copy">
+              <button type="button" class="copy-button" command="--copy" commandfor="cmd-limusc-tarball" aria-label="Copy universal tarball commands for limusc">
+                <svg class="icon-copy" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                <svg class="icon-check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              </button>
+              <span class="tip" role="status"></span>
+            </span>
+          </div>
+        </article>
+      </div>
+    </div>
+
     <footer>
       <span>
         <span data-i18n="footerSources">Sources &amp; releases:</span>
         <a href="https://github.com/angelgnz/nxctl">nxctl</a> ·
-        <a href="https://github.com/angelgnz/x56-hotas-deck">x56-hotas-deck</a>
+        <a href="https://github.com/angelgnz/x56-hotas-deck">x56-hotas-deck</a> ·
+        <a href="https://github.com/angelgnz/Limusc">limusc</a>
       </span>
       <span>
         <a href="https://github.com/angelgnz/packages">github.com/angelgnz/packages</a>
@@ -734,13 +867,14 @@ cd "x56-hotas-deck-${TAG}-x86_64" && sudo ./install.sh</code></pre>
     const translations = {
       en: {
         heroBadge: "GPG-Signed Linux Repository",
-        heroSubtitle: "Central GPG-signed package repository for nxctl and x56-hotas-deck across Ubuntu/Debian, Fedora, Fedora Atomic/Silverblue, openSUSE, Arch Linux, NixOS, and portable builds.",
+        heroSubtitle: "Central GPG-signed package repository for nxctl, x56-hotas-deck, and limusc across Ubuntu/Debian, Fedora, Fedora Atomic/Silverblue, openSUSE, Arch Linux, NixOS, and portable builds.",
         metaBaseUrl: "Repository Base URL",
         metaGpgKey: "Public GPG Key",
         metaFingerprint: "GPG Fingerprint",
         pkgTablistLabel: "Linux packages",
         nxctlTag: "NZXT Liquid Coolers & Smart Devices",
         x56Tag: "Saitek / Logitech G X56 Rhino HOTAS",
+        limuscTag: "Plex & Jellyfin Gapless Music Client",
         aptDesc: "Add the signed APT repository and install with automatic future updates:",
         dnfDesc: "Enable the RPM repository with GPG verification:",
         ostreeDesc: "Add the repository under /etc/yum.repos.d and layer the signed RPM package cleanly:",
@@ -748,19 +882,21 @@ cd "x56-hotas-deck-${TAG}-x86_64" && sudo ./install.sh</code></pre>
         archDesc: "Trust the signing key, add the [angelgnz] repository block to /etc/pacman.conf, and install:",
         nixDesc: "Run directly with Nix or enable the declarative NixOS module (services.nxctl.enable = true):",
         tarballDesc: "Download and install the standalone binaries, udev rules, and desktop entry on any Linux distribution:",
+        limuscTarballDesc: "Download and run the portable Linux binary on any x86_64 distribution (requires libmpv and WebKitGTK 4.1):",
         footerSources: "Sources & releases:",
         copied: "Copied",
         copyFailed: "Copy failed"
       },
       es: {
         heroBadge: "Repositorio Linux firmado con GPG",
-        heroSubtitle: "Repositorio central de paquetes firmados con GPG para nxctl y x56-hotas-deck en Ubuntu/Debian, Fedora, Fedora Atomic/Silverblue, openSUSE, Arch Linux, NixOS y compilaciones portables.",
+        heroSubtitle: "Repositorio central de paquetes firmados con GPG para nxctl, x56-hotas-deck y limusc en Ubuntu/Debian, Fedora, Fedora Atomic/Silverblue, openSUSE, Arch Linux, NixOS y compilaciones portables.",
         metaBaseUrl: "URL base del repositorio",
         metaGpgKey: "Llave pública GPG",
         metaFingerprint: "Huella GPG",
         pkgTablistLabel: "Paquetes Linux",
         nxctlTag: "Enfriadores líquidos y controladores NZXT",
         x56Tag: "Saitek / Logitech G X56 Rhino HOTAS",
+        limuscTag: "Cliente de música gapless para Plex y Jellyfin",
         aptDesc: "Añade el repositorio APT firmado e instala con actualizaciones automáticas:",
         dnfDesc: "Habilita el repositorio RPM con verificación GPG:",
         ostreeDesc: "Añade el repositorio en /etc/yum.repos.d e instala el paquete RPM firmado en capa:",
@@ -768,6 +904,7 @@ cd "x56-hotas-deck-${TAG}-x86_64" && sudo ./install.sh</code></pre>
         archDesc: "Confía en la llave GPG, añade el bloque [angelgnz] en /etc/pacman.conf e instala:",
         nixDesc: "Ejecuta directamente con Nix o activa el módulo declarativo de NixOS (services.nxctl.enable = true):",
         tarballDesc: "Descarga e instala los binarios autónomos, reglas udev y acceso directo en cualquier distribución Linux:",
+        limuscTarballDesc: "Descarga y ejecuta el binario portable en cualquier distribución Linux x86_64 (requiere libmpv y WebKitGTK 4.1):",
         footerSources: "Código fuente y releases:",
         copied: "Copiado",
         copyFailed: "Error al copiar"
@@ -852,6 +989,8 @@ cd "x56-hotas-deck-${TAG}-x86_64" && sudo ./install.sh</code></pre>
 
     if (window.location.hash === "#x56-hotas-deck" || window.location.hash === "#x56") {
       selectTab(document.getElementById("tab-x56"), false);
+    } else if (window.location.hash === "#limusc") {
+      selectTab(document.getElementById("tab-limusc"), false);
     }
 
     const timers = new WeakMap();
